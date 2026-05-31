@@ -179,9 +179,8 @@
 
         try {
             // Pake cors-anywhere (perlu aktivasi sekali)
-            const proxy = 'https://cors-anywhere.herokuapp.com/';
-            const apiUrl = `https://api.ikyyxd.my.id/tools/web2apk?url=${encodeURIComponent(url)}&name=${encodeURIComponent(name)}`;
-            const fullUrl = proxy + apiUrl;
+            const p = "https://api.nazirr.space/proxy/"
+            const fullUrl = `${p}https://api.ikyyxd.my.id/tools/web2apk?url=${encodeURIComponent(url)}&name=${encodeURIComponent(name)}`;
 
             const response = await fetch(fullUrl, {
                 method: 'GET',
